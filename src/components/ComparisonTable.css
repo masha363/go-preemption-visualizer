@@ -1,0 +1,72 @@
+.comparison-table-section {
+    margin-bottom: 18px;
+    padding: 22px;
+    border: 1px solid #282d3a;
+    border-radius: 16px;
+    background: rgba(19, 23, 34, 0.9);
+    box-shadow: 0 16px 50px rgba(0, 0, 0, 0.12);
+}
+
+.comparison-table-wrapper {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.comparison-table thead {
+    background: linear-gradient(
+            135deg,
+            #7b3fe4,
+            #5b2bb8
+    );
+}
+
+.comparison-table th {
+    padding: 14px;
+    color: white;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.comparison-table td {
+    padding: 14px;
+    border-bottom: 1px solid #2f3543;
+    color: #d2cfdb;
+    font-size: 14px;
+    line-height: 1.5;
+    background: #171b26;
+}
+
+.comparison-table tbody tr:nth-child(even) td {
+    background: #1b202d;
+}
+
+.comparison-table tbody tr:hover td {
+    background: #252b39;
+}
+
+.comparison-table td:first-child {
+    color: #ffffff;
+    font-weight: 700;
+    width: 24%;
+}
+
+@media (max-width: 700px) {
+
+    .comparison-table-section {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}

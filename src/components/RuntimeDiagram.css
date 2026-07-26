@@ -1,0 +1,146 @@
+.diagram-section {
+    margin-bottom: 18px;
+    padding: 22px;
+    border: 1px solid #282d3a;
+    border-radius: 16px;
+    background: rgba(19, 23, 34, 0.9);
+    box-shadow: 0 16px 50px rgba(0, 0, 0, 0.12);
+}
+
+.runtime-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    border: 1px solid #2e3443;
+    border-radius: 14px;
+    background:
+            radial-gradient(
+                    circle at 50% 0%,
+                    rgba(126, 58, 203, 0.08),
+                    transparent 42%
+            ),
+            #0f131c;
+}
+
+.diagram-row {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.diagram-node {
+    width: min(220px, 100%);
+    min-height: 128px;
+    padding: 20px;
+    border: 1px solid #353b4b;
+    border-radius: 18px;
+    background: #e5e7eb;
+    color: #151a28;
+    text-align: center;
+    transition:
+            transform 0.22s ease,
+            border-color 0.22s ease,
+            background 0.22s ease,
+            box-shadow 0.22s ease;
+}
+
+.diagram-node.goroutine-node {
+    width: min(220px, 100%);
+}
+
+.diagram-node.highlighted {
+    transform: translateY(-3px);
+    border-color: #a855f7;
+    background: linear-gradient(
+            145deg,
+            #8b3fd1,
+            #2563eb
+    );
+    color: #ffffff;
+    box-shadow:
+            0 0 0 1px rgba(168, 85, 247, 0.18),
+            0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+.diagram-node span {
+    display: block;
+    margin-bottom: 10px;
+    color: #626979;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.diagram-node.highlighted span {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.diagram-node strong {
+    display: block;
+    color: inherit;
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.diagram-node small {
+    display: block;
+    margin-top: 8px;
+    color: #4f586b;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.diagram-node.highlighted small {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.queue-node strong {
+    font-size: 19px;
+}
+
+.diagram-connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #657087;
+    font-size: 36px;
+    line-height: 1;
+    transition:
+            color 0.25s ease,
+            text-shadow 0.25s ease;
+}
+
+.diagram-connector.vertical {
+    height: 42px;
+    transform: rotate(90deg);
+}
+
+@media (max-width: 800px) {
+    .diagram-section {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .runtime-diagram {
+        padding: 16px;
+    }
+
+    .diagram-row {
+        flex-direction: column;
+    }
+
+    .diagram-row .diagram-connector {
+        transform: rotate(90deg);
+    }
+
+    .diagram-node {
+        width: min(320px, 100%);
+    }
+}
